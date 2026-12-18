@@ -1,0 +1,258 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #faf7f2;
+    color: #292524;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #78350f;
+}
+
+header a {
+    text-decoration: none;
+    color: #78350f;
+    font-weight: 600;
+}
+
+.hero {
+    min-height: 440px;
+    background:
+        linear-gradient(#0009, #000b),
+        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80')
+        center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero span {
+    color: #fbbf24;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 6vw, 65px);
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e7e5e4;
+}
+
+.hero-btn {
+    margin-top: 28px;
+    background: #b45309;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #92400e;
+}
+
+main {
+    max-width: 1250px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title span {
+    color: #92400e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.section-title p {
+    color: #78716c;
+    line-height: 1.6;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter {
+    border: 1px solid #d6d3d1;
+    background: white;
+    color: #57534e;
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.filter:hover,
+.filter.active {
+    background: #92400e;
+    border-color: #92400e;
+    color: white;
+}
+
+.filter:focus-visible,
+a:focus-visible {
+    outline: 3px solid #d97706;
+    outline-offset: 4px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #0000000d;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000018;
+}
+
+.food-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    background: #e7e5e4;
+}
+
+.food-info {
+    padding: 22px;
+}
+
+.category {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #92400e;
+    font-weight: 700;
+}
+
+.food-info h3 {
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.food-info p {
+    color: #78716c;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 48px;
+    margin-bottom: 18px;
+}
+
+.food-info strong {
+    font-size: 23px;
+    color: #92400e;
+}
+
+.food-card.hidden {
+    display: none;
+}
+
+footer {
+    background: #292524;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #d6d3d1;
+    margin-bottom: 10px;
+}
+
+footer small {
+    color: #a8a29e;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 18px 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    main {
+        padding: 35px 15px;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .filter {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
